@@ -1,4 +1,4 @@
-# ruff:file-ignore[unused-function-argument, import-private-name]
+# ruff:file-ignore[unused-function-parameter, import-private-name]
 
 from __future__ import annotations
 
