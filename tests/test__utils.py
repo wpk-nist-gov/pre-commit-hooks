@@ -31,7 +31,7 @@ from sync_pre_commit_hooks._utils import (  # ruff:ignore[import-private-name]
     ],
 )
 def test_get_language_version(
-    example_path: Path,  # ruff:ignore[unused-function-argument]
+    example_path: Path,  # ruff:ignore[unused-function-parameter]
     python_version: str | None,
     python_version_file: str,
     create_file: bool,

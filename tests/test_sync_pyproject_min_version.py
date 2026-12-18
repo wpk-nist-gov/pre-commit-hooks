@@ -1,5 +1,5 @@
 # pyright: reportUnknownLambdaType=false
-# ruff:file-ignore[unused-lambda-argument]
+# ruff:file-ignore[unused-lambda-parameter]
 from __future__ import annotations
 
 from contextlib import nullcontext
